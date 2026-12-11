@@ -68,8 +68,11 @@
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DaffaAlfiannoor&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DaffaAlfiannoor&layout=compact&theme=algolia" alt="Top languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DaffaAlfiannoor&theme=github_dark" alt="GitHub profile details"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DaffaAlfiannoor&theme=github_dark" alt="Repos per language"/>
 </p>
 
 ---

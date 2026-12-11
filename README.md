@@ -23,7 +23,6 @@
 
 - 🎓 Studying **Data Science & Machine Learning** at Universitas Gunadarma, based in Depok, Indonesia.
 - 🌱 Currently learning **Machine Learning** — from classical models to deep learning, with evaluation that tells the truth.
-- 🔭 Building **ThermoGuard**, a semi-supervised anomaly detection system for industrial machine temperature sensors.
 - 🧩 I like end-to-end work: EDA, leakage-safe features, models, dashboards, and deployment.
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/muhammad-daffa-alfiannoor/).
 
